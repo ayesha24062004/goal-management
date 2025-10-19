@@ -1,0 +1,238 @@
+/* =================== Body & App Container =================== */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+
+.app-container {
+  width: 100%;
+  max-width: 540px;
+  padding: 30px 25px;
+  border-radius: 15px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* Light Theme */
+.light-mode {
+  background: #f0f8ff;
+  color: #222;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* Dark Theme */
+.dark-mode {
+  background: #121212;
+  color: #f0f0f0;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+}
+
+/* =================== Dark Mode Toggle Button =================== */
+.dark-mode-toggle {
+  margin-bottom: 15px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.light-mode .dark-mode-toggle {
+  background: #2196f3;
+  color: #fff;
+}
+
+.light-mode .dark-mode-toggle:hover {
+  background: #1976d2;
+}
+
+.dark-mode .dark-mode-toggle {
+  background: #f44336;
+  color: #fff;
+}
+
+.dark-mode .dark-mode-toggle:hover {
+  background: #d32f2f;
+}
+
+/* =================== Goal Form =================== */
+.goal-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.goal-form input,
+.goal-form select {
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 16px;
+  border: 1px solid;
+  transition: 0.3s;
+}
+
+.light-mode .goal-form input,
+.light-mode .goal-form select {
+  background: #fff;
+  color: #222;
+  border-color: #ccc;
+}
+
+.dark-mode .goal-form input,
+.dark-mode .goal-form select {
+  background: #2a2a2a;
+  color: #f0f0f0;
+  border-color: #444;
+}
+
+.goal-form button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.light-mode .goal-form button {
+  background: #2196f3;
+  color: white;
+}
+
+.light-mode .goal-form button:hover {
+  background: #1976d2;
+}
+
+.dark-mode .goal-form button {
+  background: #2196f3;
+  color: white;
+}
+
+.dark-mode .goal-form button:hover {
+  background: #1976d2;
+}
+
+/* =================== Goal List Cards =================== */
+.goal-list {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding: 10px 0;
+  margin: 0 auto;
+}
+
+.goal-item {
+  flex: 0 0 auto;
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 12px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.3s;
+}
+
+.light-mode .goal-item {
+  background: #f9f9f9;
+  color: #222;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+.dark-mode .goal-item {
+  background: #2a2a2a;
+  color: #f0f0f0;
+  box-shadow: 0 2px 6px rgba(255,255,255,0.06);
+}
+
+.goal-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.goal-text.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.delete-btn {
+  background: #f44336;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.delete-btn:hover {
+  background: #d32f2f;
+}
+
+/* =================== Dashboard =================== */
+.dashboard {
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.light-mode .dashboard {
+  background: #ffffff;
+  color: #222;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.dark-mode .dashboard {
+  background: #1e1e1e;
+  color: #f0f0f0;
+  box-shadow: 0 4px 10px rgba(255,255,255,0.08);
+}
+
+.dashboard-section {
+  margin-bottom: 15px;
+}
+
+.progress-bar {
+  width: 80%;
+  height: 18px;
+  background: #e0e0e0;
+  margin: 5px auto;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.dark-mode .progress-bar {
+  background: #333;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  transition: width 0.5s ease;
+}
+
+.progress-fill.low {
+  background: #4caf50;
+}
+
+.progress-fill.medium {
+  background: #ff9800;
+}
+
+.progress-fill.high {
+  background: #f44336;
+}
+/* =================== App Title =================== */
